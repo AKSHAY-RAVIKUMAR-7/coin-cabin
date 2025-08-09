@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coin Cabin — Futuristic</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Coin Cabin</div>
+      <div class="balance">Total: <span id="total">₹ 0.00</span></div>
+    </header>
+
+    <main>
+      <aside class="panel form-panel glass">
+        <h2>Add / Edit</h2>
+        <form id="coin-form">
+          <input type="hidden" id="coin-id">
+          <label> Name <input id="name" required placeholder="Bitcoin"></label>
+          <label> Symbol <input id="symbol" required placeholder="BTC"></label>
+          <label> Price <input id="price" type="number" step="0.0001" required placeholder="0.00"></label>
+          <div class="buttons">
+            <button type="submit" class="btn primary">Save</button>
+            <button type="button" class="btn outline" id="cancel">Cancel</button>
+          </div>
+        </form>
+      </aside>
+
+      <section class="panel list-panel glass">
+        <div class="controls">
+          <input id="search" placeholder="Search name or symbol...">
+          <button id="refresh" class="small">Refresh</button>
+        </div>
+        <table id="coins-table">
+          <thead>
+            <tr><th>ID</th><th>Name</th><th>Symbol</th><th>Price</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="footer">Coin Cabin — local-only demo</footer>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>

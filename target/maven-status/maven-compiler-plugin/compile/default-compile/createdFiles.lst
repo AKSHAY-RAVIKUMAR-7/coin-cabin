@@ -1,0 +1,4 @@
+com\coincabin\controller\CoinController.class
+com\coincabin\CoinCabinApplication.class
+com\coincabin\model\Coin.class
+com\coincabin\service\CoinService.class
